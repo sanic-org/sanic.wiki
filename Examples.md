@@ -5,34 +5,20 @@ Contains examples of plugins and Sanic that are outside the scope of Sanic core.
 ## Table of Contents
 
 * [Aiohttp](#aiohttp)
-
-* [Asyncorm](#asyncorm)
-
-* [Cache](#cache)
-
-* [Dask Distributed](#dask-distributed)
-
-* [Detailed Example](#detailed-example)
-
-* [Jinja](#jinja)
-
-* [PlotlyJS](#plotlyjs)
-
 * [AioMysql with Global Pool](#aiomysql-with-global-pool)
-
 * [Aiopeewee](#aiopeewee)
-
-* [Aiopg](#aiopg)
-
 * [Aiopg + SQLAlchemy](#aiopg-+-sqlalchemy)
-
+* [Aiopg](#aiopg)
 * [Aioredis](#aioredis)
-
+* [Asyncorm](#asyncorm)
 * [Asyncpg](#asyncpg)
-
+* [Cache](#cache)
+* [Dask Distributed](#dask-distributed)
+* [Detailed Example](#detailed-example)
+* [Jinja](#jinja)
 * [Motor](#motor)
-
 * [Peewee](#peewee)
+* [PlotlyJS](#plotlyjs)
 
 
 ---
