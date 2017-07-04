@@ -104,7 +104,7 @@ def ignore_404s(request, exception):
                  'status': exception.status_code,
                  'error': exception.args[0],
                  'results': None,
-                 })
+                 }, exception.status_code)
 
 
 @app.exception(URLBuildError)
@@ -113,7 +113,7 @@ def ignore_urlbuilderrors(request, exception):
                  'status': exception.status_code,
                  'error': exception.args[0],
                  'results': None,
-                 })
+                 }, exception.status_code)
 
 
 # now the propper sanic workflow
