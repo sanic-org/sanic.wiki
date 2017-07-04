@@ -1017,17 +1017,15 @@ from sanic import response
 
 app = Sanic('motor_mongodb')
 
-
-def get_db():
+@app.listener('before_server_start')
+def init(sanic, loop):
+    global db
     from motor.motor_asyncio import AsyncIOMotorClient
-    mongo_uri = "mongodb://0.0.0.0:27017/test"
-    client = AsyncIOMotorClient(mongo_uri)
-    return client['test']
-
+    mongo_uri = "mongodb://127.0.0.1:27017/test"
+    db = AsyncIOMotorClient(mongo_uri)['test']
 
 @app.route('/objects', methods=['GET'])
 async def get(request):
-    db = get_db()
     docs = await db.test_col.find().to_list(length=100)
     for doc in docs:
         doc['id'] = str(doc['_id'])
@@ -1039,7 +1037,6 @@ async def get(request):
 async def new(request):
     doc = request.json
     print(doc)
-    db = get_db()
     object_id = await db.test_col.save(doc)
     return response.json({'object_id': str(object_id)})
 
