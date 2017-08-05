@@ -7,7 +7,7 @@ Contains examples of plugins and Sanic that are outside the scope of Sanic core.
 * [Aiohttp](#aiohttp)
 * [AioMysql with Global Pool](#aiomysql-with-global-pool)
 * [Aiopeewee](#aiopeewee)
-* [Aiopg + SQLAlchemy](#aiopg-+-sqlalchemy)
+* [Aiopg + SQLAlchemy](#aiopg--sqlalchemy)
 * [Aiopg](#aiopg)
 * [Aioredis](#aioredis)
 * [Asyncorm](#asyncorm)
