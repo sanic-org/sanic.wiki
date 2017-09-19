@@ -1099,7 +1099,7 @@ class AsyncManager(Manager):
 
 
 def _get_meta_db_class(db):
-    """creating a declartive class model for db"""
+    """creating a declarative class model for db"""
     class _BlockedMeta(BaseModel):
         def __new__(cls, name, bases, attrs):
             _instance = super(_BlockedMeta, cls).__new__(cls, name, bases, attrs)
