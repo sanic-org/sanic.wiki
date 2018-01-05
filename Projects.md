@@ -7,4 +7,4 @@ The following is a list of Sanic in production use.
 * [json-head](https://json-head.now.sh/): explained in [Deploying an asynchronous Python microservice with Sanic and Zeit Now](https://simonwillison.net/2017/Oct/14/async-python-sanic-now/)
 * [datasette](https://github.com/simonw/datasette) - a tool for providing instant JSON API for your SQLite databases. [More information here](https://simonwillison.net/2017/Nov/13/datasette/).
 * [devmap - Learning mindmaps](https://github.com/sourcepirate/devmap)
-* [NMT - Network Mapper Tool](https://gitlab.com/gbnk0/nmt) - A tool for mapping networks
+* [NMT - Network Mapper Tool](https://github.com/gbnk0/nmt) - A tool for mapping networks
