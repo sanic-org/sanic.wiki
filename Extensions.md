@@ -24,3 +24,4 @@ A list of Sanic extensions created by the community.
 - [UserAgent](https://github.com/lixxu/sanic-useragent): Add `user_agent` to request
 - [pytest-sanic](https://github.com/yunstanford/pytest-sanic): A pytest plugin for Sanic. It helps you to test your code asynchronously.
 - [jinja2-sanic](https://github.com/yunstanford/jinja2-sanic): a jinja2 template renderer for Sanic.
+- [Sanicargs](https://github.com/trustpilot/python-sanicargs): Parse query args in Sanic using type annotations and a decorator.
