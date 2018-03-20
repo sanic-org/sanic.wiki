@@ -29,4 +29,4 @@ A list of Sanic extensions created by the community.
 - [sanic-token-auth](https://github.com/saabeilin/sanic-token-auth): Simple token-based authentication.
 - [sanic-rollbar](https://github.com/saabeilin/sanic-rollbar): Rollbar (exception reporting) integration for Sanic
 - [sanic-statsd](https://github.com/saabeilin/sanic-statsd): StatsD (currently only DataDog; WIP) metrics collection for Sanic
-
+- [GINO](https://github.com/fantix/gino): A lightweight asynchronous ORM based on SQLAlchemy core, with asyncpg dialect and Sanic extension.
