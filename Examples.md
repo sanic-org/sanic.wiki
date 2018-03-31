@@ -289,7 +289,7 @@ import uuid
 
 from sanic import Sanic
 from sanic.response import json
-from sanic.log import log
+from sanic.log import logger
 
 from aiocache import caches, cached
 
@@ -318,7 +318,7 @@ def init_cache(sanic, loop):
 # You can use alias or pass explicit args instead
 @cached(key="my_custom_key", ttl=30, alias="default")
 async def expensive_call():
-    log.info("Expensive has been called")
+    logger.info("Expensive has been called")
     await asyncio.sleep(3)
     # You are storing the whole dict under "my_custom_key"
     return {"test": str(uuid.uuid4())}
@@ -334,13 +334,13 @@ async def get_cache_value():
 
 @app.route("/")
 async def test(request):
-    log.info("Received GET /")
+    logger.info("Received GET /")
     return json(await expensive_call())
 
 
 @app.route("/retrieve")
 async def test(request):
-    log.info("Received GET /retrieve")
+    logger.info("Received GET /retrieve")
     return json(await get_cache_value())
 
 
