@@ -9,3 +9,4 @@ The following is a list of Sanic in production use.
 * [devmap - Learning mindmaps](https://github.com/sourcepirate/devmap)
 * [NMT - Network Mapper Tool](https://github.com/gbnk0/nmt) - A tool for mapping networks
 * [FlashLight](https://github.com/dlguys/flashlight) - A NeuralNetwork Visualization tool built on/for PyTorch/ONNX
+* [ExchangeratesAPI.io](https://exchangeratesapi.io) - Exchange rates with currency conversion
