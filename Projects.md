@@ -8,5 +8,5 @@ The following is a list of Sanic in production use.
 * [datasette](https://github.com/simonw/datasette) - a tool for providing instant JSON API for your SQLite databases. [More information here](https://simonwillison.net/2017/Nov/13/datasette/).
 * [devmap - Learning mindmaps](https://github.com/sourcepirate/devmap)
 * [NMT - Network Mapper Tool](https://github.com/gbnk0/nmt) - A tool for mapping networks
-* [FlashLight](https://github.com/dlguys/flashlight) - A NeuralNetwork Visualization tool built on/for PyTorch/ONNX
+* [TuringNetwork](https://github.com/turingnetworkai/turingnetwork) - A NeuralNetwork Visualization tool built on/for PyTorch/ONNX
 * [exchangeratesapi.io](https://github.com/madisvain/exchangeratesapi) - Exchange rates with currency conversion 
