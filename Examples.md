@@ -496,16 +496,15 @@ async def set_state(request, user_id):
 
 def configure():
     # Setup environment variables
-    env_vars = [os.environ.get(v, None) for v in ENV_VARS]
+    env_vars = [(v, os.environ.get(v, None)) for v in ENV_KEYS]
     if not all(env_vars):
         # Send back environment variables that were not set
-        return False, ", ".join([ENV_VARS[i] for i, flag in env_vars if not flag])
+        return False, ", ".join([key for key, flag in env_vars if not flag])
     else:
         # Add all the env vars to our app config
-        app.config.update({k: v for k, v in zip(ENV_VARS, env_vars)})
+        app.config.update({k: v for k, v in zip(ENV_KEYS, env_vars)})
         setup_logging()
     return True, None
-
 
 def setup_logging():
     logging_format = "[%(asctime)s] %(process)d-%(levelname)s "
