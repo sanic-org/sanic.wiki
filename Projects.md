@@ -9,4 +9,5 @@ The following is a list of Sanic in production use.
 * [devmap - Learning mindmaps](https://github.com/sourcepirate/devmap)
 * [NMT - Network Mapper Tool](https://github.com/gbnk0/nmt) - A tool for mapping networks
 * [TuringNetwork](https://github.com/turingnetworkai/turingnetwork) - A NeuralNetwork Visualization tool built on/for PyTorch/ONNX
-* [exchangeratesapi.io](https://github.com/madisvain/exchangeratesapi) - Exchange rates with currency conversion 
+* [exchangeratesapi.io](https://github.com/madisvain/exchangeratesapi) - Exchange rates with currency conversion
+* [swagger-py-codegen](https://github.com/guokr/swagger-py-codegen) - a Python web framework generator supports Sanic, Flask, Tornado, Falcon
