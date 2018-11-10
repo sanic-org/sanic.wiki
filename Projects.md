@@ -13,3 +13,4 @@ The following is a list of Sanic in production use.
 * [swagger-py-codegen](https://github.com/guokr/swagger-py-codegen) - a Python web framework generator supports Sanic, Flask, Tornado, Falcon
 * [Simple-image-classifier](https://github.com/gbnk0/simple-image-classifier) - A microservice for image classification, based on tensorflow
 * [Cape-webservices](https://github.com/bloomsburyai/cape-webservices) - Cape is a suite of open-source libraries to manage a question-answering model that answers questions by "reading" documents automatically.
+* [PubGate](https://github.com/autogestion/pubgate) - Decentralized social networking server ([ActivityPub protocol](https://www.w3.org/TR/activitypub/))
