@@ -21,7 +21,7 @@ A list of Sanic extensions created by the community.
 - [SanicCRUD-vue](https://github.com/boylegu/SanicCRUD-vue): A example demo base Sanic with vueJS + webpack
 - [Sanic CRUD](https://github.com/Typhon66/sanic_crud): CRUD REST API generation with peewee models.
 - [Sanic EnvConfig](https://github.com/jamesstidard/sanic-envconfig): Pull environment variables into your sanic config.
-- [Secure](https://github.com/cakinney/secure) 🔒 security headers and cookie attributes for Python web frameworks
+- [Secure](https://github.com/cakinney/secure)🔒: Security headers and cookie attributes for Python web frameworks
 - [Sessions](https://github.com/subyraman/sanic_session): Support for sessions. Allows using redis, memcache or an in memory store.
 - [Webargs-Sanic](https://github.com/EndurantDevs/webargs-sanic): Validation. 
 Sanic integration with Webargs.
