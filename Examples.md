@@ -1128,6 +1128,7 @@ AsyncBaseModel = declarative_base(database='test',
                                   user='postgres',
                                   password='mysecretpassword')
 
+
 # let's create a simple key value store:
 class KeyValue(AsyncBaseModel):
     key = peewee.CharField(max_length=40, unique=True)
