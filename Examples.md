@@ -868,7 +868,7 @@ metadata = sa.MetaData()
 polls = sa.Table('sanic_polls', metadata,
                  sa.Column('id', sa.Integer, primary_key=True),
                  sa.Column('question', sa.String(50)),
-                 sa.Column("pub_date", sa.DateTime))
+                 sa.Column('pub_date', sa.DateTime))
 
 
 app = Sanic(name=__name__)
